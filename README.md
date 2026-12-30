@@ -4,7 +4,7 @@ Ever wished your laptop battery could charge up to 1000 instead of 100? Meet a l
 
 ## How to Install
 
-1. **Download the release:** Go to the **Releases** section on the right sidebar, download `Battrofy-v1.0.0.zip`, and extract the files directly into your **Downloads** folder.
+1. **Download the release:** Go to the **Releases** section on the right sidebar, download `Battrofy2026.zip`, and extract the files directly into your **Downloads** folder.
 2. **Keep the main script in Downloads:** Make sure `Batterycode.ps1` remains inside your `Downloads` folder so the startup script can locate it.
 3. **Set up auto-start:** Move `defaultstartup (MOVE TO STARTUP).vbs` into your Windows Startup folder (press `Win + R`, type `shell:startup`, and press Enter).
 
