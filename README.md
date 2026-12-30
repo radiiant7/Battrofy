@@ -1,6 +1,6 @@
 # Battrofy
 
-Ever wished your laptop battery could charge up to 1000 instead of 100? Battrofy is a lightweight Windows system tray monitor featuring smooth live updates and an instant scale slider.
+Ever wished your laptop battery could charge up to 1000 instead of 100? Meet a lightweight Windows system tray monitor featuring smooth live updates and an instant scale slider if you want to charge your laptop to 101%!
 
 ## How to Install
 
